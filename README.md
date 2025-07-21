@@ -10,7 +10,6 @@
 - 🔭 I’m currently working on: an AI chatbot using React and Node.js...
 - 🌱 I’m currently learning ..: advanced web development and computer science at university
 - 👯 I’m looking to collaborate on ...open-source React projects and internship opportunities 
-- 💬 Ask me about ... React, JavaScript, university CS courses, or fun tech projects
 - 😄 Pronouns: ... just call me(Bethlehem)
 - ⚡ Fun fact: ... Some of my best ideas come when I’m not thinking about work at all.
 
