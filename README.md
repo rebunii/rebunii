@@ -1,7 +1,7 @@
 # 👋Hello, I’m Bethlehem Mebratu!
 
 
-🎓 I’m a 3rd-Year Computer Science Student at Debre Berhan University 
+🎓 I’m a 4th-Year Computer Science Student at Debre Berhan University 
 💻 Passionate about React, AI, Java, os, and Web Development 
 🚀 Currently working on an AI Chatbot and University Website Clone  
 ## 🤝 Let’s Connect!
